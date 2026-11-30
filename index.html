@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Sára, a 15 éves cica története és családi fotóalbuma. Az óbudai útszéltől az érdi hétköznapokig.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="hu_HU">
+  <meta property="og:title" content="Sára · Élünk-éldegélünk">
+  <meta property="og:description" content="Egy cirmos története 26 fotóban, az első estétől az érdi hétköznapokig.">
+  <meta property="og:url" content="/">
+  <meta property="og:image" content="/kepek/sara-facebook-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sára, a cirmos közelről az ablaknál. Felirat: Sára, Élünk-éldegélünk.">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Sára · Élünk-éldegélünk</title>
+  <link rel="icon" href="data:,">
+  <style>
+    @font-face { font-family: "Editor’s Note"; src: url("kepek/editors-note-normal.woff") format("woff"); font-style: normal; font-weight: 300; font-display: swap; }
+    @font-face { font-family: "Editor’s Note"; src: url("kepek/editors-note-italic.woff") format("woff"); font-style: italic; font-weight: 300; font-display: swap; }
+    :root {
+      color-scheme: light;
+      --masthead-height: 5.5rem;
+      --paper: #fff;
+      --plum: #38222e;
+      --graphite: #202022;
+      --ink: #362831;
+      --muted: #6a565e;
+      --berry: #8d3b4d;
+      --page-gutter: clamp(1.5rem, 7.4vw, 8rem);
+      --section-space: clamp(5rem, 10vw, 10rem);
+      --serif: "Editor’s Note", Georgia, serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.7 var(--sans); }
+    a { color: inherit; text-underline-offset: .24em; }
+    button { font: inherit; }
+    img { display: block; max-width: 100%; }
+    h1, h2, h3, p, figure { margin: 0; }
+    h1, h2, h3, .wordmark { font-family: var(--serif); font-weight: 300; }
+    h2 { font-size: clamp(2.65rem, 6.15vw, 6rem); line-height: 1.07; letter-spacing: -.043em; }
+    h3 { font-size: clamp(1.65rem, 2.65vw, 2.55rem); line-height: 1.19; letter-spacing: -.025em; }
+    em { font-weight: inherit; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+    section[id] { scroll-margin-top: 1.5rem; }
+    .wrap { width: min(calc(100% - 2 * var(--page-gutter)), 1264px); margin-inline: auto; }
+    .eyebrow { font-size: .875rem; line-height: 1.4; letter-spacing: .115em; font-weight: 650; text-transform: uppercase; color: var(--berry); }
+    .skip { position: absolute; left: 1rem; top: 1rem; padding: .5rem 1rem; background: var(--paper); transform: translateY(-150%); z-index: 3; }
+    .skip:focus { transform: translateY(0); }
+    .site-head { position: absolute; z-index: 1; inset: 0 0 auto; min-height: var(--masthead-height); display: flex; justify-content: space-between; align-items: center; gap: 1rem; color: #fff; background: transparent; }
+    .wordmark { font-size: 1.9rem; letter-spacing: -.025em; font-style: italic; line-height: 1; text-decoration: none; }
+    .site-head nav { display: flex; align-items: center; gap: clamp(1.15rem, 4vw, 3.3rem); }
+    .site-head nav a { font-size: .875rem; font-weight: 600; text-decoration: none; }
+    .site-head nav a:hover, .blog-links a:hover h3 { text-decoration: underline; text-underline-offset: .16em; }
+    .hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: calc(clamp(34rem, 45vw, 50rem) + 76px); padding-top: var(--masthead-height); overflow: hidden; color: #fff; background: #2a2025; }
+    .hero-picture, .hero-picture img, .hero::before { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hero-picture { z-index: -2; }
+    .hero-picture img { object-fit: cover; object-position: 50% 32%; }
+    .hero::before { content: ""; z-index: -1; background: linear-gradient(180deg, rgb(18 13 17 / .81), rgb(18 13 17 / .62) 4.75rem, transparent 10.5rem), linear-gradient(90deg, rgb(24 15 21 / .91), rgb(24 15 21 / .77) 27%, rgb(24 15 21 / .26) 58%, transparent 86%); }
+    .hero-copy { padding-block: clamp(3rem, 6vw, 6rem); }
+    .hero h1 { font-size: clamp(7rem, 14vw, 13rem); line-height: .9; letter-spacing: -.055em; margin: .13em 0 .16em -.045em; }
+    .hero-link { display: inline-flex; align-items: center; justify-content: center; min-height: 3.75rem; margin-top: 2rem; padding: .9rem 2.25rem; border: 1px solid currentColor; font-size: .875rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; transition: background-color .22s ease, color .22s ease; }
+    .hero-link:hover { color: var(--plum); background: #fff; }
+    .origin-section { padding-block: var(--section-space) calc(.65 * var(--section-space)); }
+    .origin { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1fr); gap: clamp(2rem, 8.2vw, 7.6rem); align-items: center; }
+    .origin .eyebrow { margin-bottom: 1.35rem; }
+    .origin h2 { margin-bottom: clamp(1.65rem, 3.2vw, 3rem); }
+    .origin-copy p + p { margin-top: 1.15rem; }
+    .origin-picture { color: var(--muted); }
+    .origin-picture img { width: 100%; height: auto; }
+    .origin-picture figcaption { margin-top: .85rem; font-size: .875rem; }
+    .timeline-section { padding-block: calc(.75 * var(--section-space)); color: #fff; background: var(--graphite); }
+    .timeline-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: clamp(2.5rem, 8.5vw, 8rem); }
+    .timeline-title em { display: block; }
+    .timeline { display: grid; gap: clamp(2.6rem, 5vw, 4.8rem); list-style: none; padding: 0; margin: 0; }
+    .timeline .eyebrow { margin-bottom: .75rem; color: #efbac8; }
+    .timeline h3 { margin-bottom: 1.15rem; }
+    .timeline p + p { margin-top: .95rem; }
+    .character-section, .archive-section { position: relative; isolation: isolate; display: grid; align-items: center; overflow: hidden; color: #fff; background: var(--graphite); }
+    .character-section { min-height: clamp(40rem, 56vw, 53rem); padding-block: calc(.85 * var(--section-space)); }
+    .character-photo, .archive-media, .character-section::before, .archive-section::before { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .character-photo, .archive-media { z-index: -2; object-fit: cover; }
+    .character-photo { object-position: center 55%; }
+    .character-section::before, .archive-section::before { content: ""; z-index: -1; }
+    .character-section::before { background: linear-gradient(90deg, rgb(26 17 22 / .91), rgb(26 17 22 / .79) 35%, rgb(26 17 22 / .22) 68%, rgb(26 17 22 / .04)); }
+    .character .eyebrow, .archive .eyebrow { color: #fff; }
+    .character-copy { max-width: 39rem; }
+    .character-copy > p:not(.eyebrow) { max-width: 47ch; }
+    .character h2 { margin: 1rem 0 clamp(1.65rem, 3.2vw, 3rem); }
+    .character p + p { margin-top: 1.15rem; }
+    .album-section { padding-block: var(--section-space); }
+    .album-heading { display: flex; justify-content: space-between; gap: 1.2rem; align-items: end; margin-bottom: clamp(2rem, 5vw, 4.8rem); }
+    .album-heading p { color: var(--muted); font-size: .875rem; }
+    .album-group + .album-group { margin-top: var(--section-space); }
+    .album-group h3 { margin: 0 0 clamp(1.5rem, 3.2vw, 3rem); }
+    .album { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(.85rem, 2.35vw, 2.5rem); row-gap: clamp(1.8rem, 5.7vw, 5.5rem); align-items: center; }
+    .tile { grid-column: span 6; display: block; min-width: 0; cursor: pointer; text-align: left; color: inherit; border: 0; padding: 0; text-decoration: none; background: var(--paper); }
+    .tile--lead { grid-column: 1 / span 8; }
+    .tile--feature { grid-column: span 8; }
+    .tile--compact { grid-column: span 4; }
+    .tile--center, .tile--finale { grid-column: 1 / -1; justify-self: center; }
+    .tile--center { width: min(72%, 48rem); }
+    .tile--finale { width: min(78%, 22.5rem); margin-top: clamp(.5rem, 4vw, 3rem); }
+    .tile .photo { padding: 0; overflow: hidden; background: #f3f1f2; }
+    .tile img { width: 100%; height: auto; aspect-ratio: var(--photo-ratio, 4 / 3); object-fit: cover; transition: transform .27s ease; }
+    .tile--lead img { aspect-ratio: 3 / 2; }
+    .tile--finale img { aspect-ratio: auto; }
+    .tile:hover img { transform: scale(1.045); }
+    .tile > span { display: block; padding: .85rem 0 0; }
+    .tile-caption { font: 300 clamp(1.05rem, 1.6vw, 1.42rem)/1.25 var(--serif); }
+    .tile-date { display: block; margin-top: .32rem; color: var(--muted); font: 450 .8125rem/1.4 var(--sans); }
+    .archive-section { min-height: clamp(35rem, 51vw, 49rem); padding-block: calc(.45 * var(--section-space) + 57px) calc(.65 * var(--section-space) + 57px); }
+    .archive-media { object-position: center 57%; }
+    .archive-section::before { background: linear-gradient(100deg, rgb(20 17 21 / .87), rgb(20 17 21 / .59) 52%, rgb(20 17 21 / .78)); }
+    .archive { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1fr); gap: clamp(1.8rem, 7vw, 5.4rem); }
+    .archive h2 { font-size: clamp(2.5rem, 5.3vw, 5.4rem); }
+    .blog-links { display: grid; gap: clamp(2rem, 4vw, 3.7rem); }
+    .blog-links a { display: block; text-decoration: none; }
+    .blog-links h3 { margin-top: .7rem; }
+    .blog-links p:last-child { margin-top: .85rem; font-size: .95rem; }
+    .archive-motion { position: absolute; inset-block-end: 1.25rem; inset-inline-end: var(--page-gutter); padding: .4rem .7rem; border: 1px solid currentColor; color: #fff; background: rgb(20 17 21 / .75); cursor: pointer; font-size: .8125rem; }
+    .site-foot { padding-block: 2.15rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; }
+    .site-foot p { font: 300 1.55rem/1.3 var(--serif); }
+    .footer-links { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.4rem; }
+    .footer-links a { font-size: .875rem; font-weight: 600; }
+    .contact-link { display: inline-block; padding: .65rem 1.1rem; border: 1px solid currentColor; letter-spacing: .13em; text-transform: uppercase; text-decoration: none; }
+    .contact-link:hover { color: #fff; background: var(--graphite); }
+    dialog { width: min(1040px, calc(100% - 24px)); max-width: none; max-height: calc(100% - 24px); margin: auto; padding: 0; border: 1px solid #b790a0; color: #fbefe6; background: var(--plum); }
+    dialog::backdrop { background: rgb(32 19 26 / .87); }
+    .lightbox { padding: clamp(.7rem, 2.25vw, 1.35rem); }
+    .lightbox-top, .lightbox-controls { display: flex; align-items: center; justify-content: space-between; gap: .65rem; }
+    .lightbox-top { margin-bottom: .7rem; }
+    .lightbox-top h2 { font-size: 1.4rem; letter-spacing: 0; }
+    .lightbox img { width: 100%; height: min(65vh, 720px); object-fit: contain; background: #291923; }
+    .lightbox figcaption { margin: .6rem 0; font-size: .94rem; }
+    .lightbox button { border: 1px solid #ba96a5; background: transparent; color: inherit; border-radius: 2rem; padding: .4rem .7rem; cursor: pointer; font-size: .875rem; }
+    .lightbox button:hover { background: #674052; }
+    .cookie-notice { position: fixed; z-index: 2; inset-inline-end: max(1rem, env(safe-area-inset-right)); inset-block-end: max(1rem, env(safe-area-inset-bottom)); width: min(25rem, calc(100% - 2rem)); padding: clamp(1.2rem, 3vw, 1.85rem); color: var(--ink); background: var(--paper); box-shadow: 0 8px 36px rgb(36 22 31 / .18); }
+    .cookie-notice h2 { font-size: 2rem; }
+    .cookie-notice p { margin: .75rem 0 1.15rem; font-size: .9rem; line-height: 1.55; }
+    .cookie-notice button { border: 0; border-radius: 3rem; padding: .65rem 1.25rem; color: #fff; background: var(--plum); cursor: pointer; font-size: .875rem; font-weight: 650; }
+    .cookie-notice button:hover { background: var(--berry); }
+    @media (max-width: 840px) {
+      .hero h1 { font-size: clamp(6.1rem, 16vw, 9rem); }
+      .origin { gap: 2.5rem; }
+    }
+    @media (max-width: 640px) {
+      :root { --page-gutter: clamp(1.25rem, 6.4vw, 2.5rem); --masthead-height: 4.25rem; }
+      .site-head nav { gap: .85rem; }
+      .origin, .timeline-layout, .archive { grid-template-columns: 1fr; }
+      .hero { min-height: calc(clamp(35rem, 79vh, 44rem) + 76px); min-height: calc(clamp(35rem, 79svh, 44rem) + 76px); align-items: end; }
+      .hero::before { background: linear-gradient(180deg, rgb(18 13 17 / .82), rgb(18 13 17 / .67) 3.75rem, transparent 8rem), linear-gradient(0deg, rgb(24 15 21 / .96), rgb(24 15 21 / .81) 31%, rgb(24 15 21 / .3) 61%, transparent 83%); }
+      .hero-copy { padding-block: 3rem 2.5rem; }
+      .hero h1 { font-size: clamp(7rem, 25vw, 9rem); }
+      .hero-picture img { object-position: 68% 24%; }
+      .hero-link { min-height: 3.5rem; margin-top: 1.25rem; padding-inline: 1.65rem; }
+      .character-section { min-height: 41rem; align-items: end; padding-block: 12rem 3.5rem; }
+      .character-photo { object-position: 54% 43%; }
+      .character-section::before { background: linear-gradient(0deg, rgb(26 17 22 / .98), rgb(26 17 22 / .82) 48%, rgb(26 17 22 / .13) 91%); }
+      .tile--feature, .tile--compact { grid-column: span 6; }
+      .tile--lead { grid-column: 1 / -1; }
+      .tile--center { width: min(90%, 33rem); }
+      .album-heading { flex-wrap: wrap; }
+      .archive-section::before { background: linear-gradient(0deg, rgb(20 17 21 / .89), rgb(20 17 21 / .67) 65%, rgb(20 17 21 / .78)); }
+    }
+    @media (max-width: 360px) {
+      .site-head nav { gap: .6rem; }
+      .site-head nav a { font-size: .8125rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body id="eleje">
+  <a href="#tartalom" class="skip">Ugrás a tartalomhoz</a>
+  <header class="site-head wrap">
+    <a class="wordmark" href="#eleje" aria-label="Sára, az oldal teteje">Sára</a>
+    <nav aria-label="Oldalon belüli navigáció">
+      <a href="#tortenet">Történet</a>
+      <a href="#album">Fotóalbum</a>
+      <a href="#blog">A blogból</a>
+    </nav>
+  </header>
+  <main id="tartalom">
+    <div class="hero">
+      <picture class="hero-picture"><source media="(max-width: 640px)" srcset="kepek/sara-hero-mobil.webp"><img src="kepek/sara-hero-szeles.webp" width="1536" height="1320" alt="Sára, a cirmos macska az ablak felé néz." loading="eager" decoding="async" fetchpriority="high"></picture>
+      <div class="hero-copy wrap">
+        <h1>Sára</h1>
+        <a class="hero-link" href="#tortenet">Sára története</a>
+      </div>
+    </div>
+
+    <section id="tortenet" class="origin-section" aria-labelledby="origin-title">
+      <div class="origin wrap">
+        <div class="origin-copy">
+          <p class="eyebrow"><time datetime="2011-10-10">2011. október 10.</time> · Óbuda</p>
+          <h2 id="origin-title">„Jaj, egy <em>kiccica!”</em></h2>
+          <p>Egy októberi délután találtuk. W. Zs. látta meg először.</p>
+          <p>A Római partról a rakpart felé autóztunk, amikor egy apró cica az autók közé próbált kijutni. Félreálltam, W. Zs. kiszállt, a cica pedig beszaladt a betonfal tövébe. Hívogattuk, végül nekem sikerült megfognom.</p>
+          <p>Az óbudai állatorvos szerint egészséges volt és úgy négyhetes. Hazavittük Érdre a másik négy macskánk mellé. Az első héten a kanapé alatt lakott, aztán apránként előmerészkedett.</p>
+        </div>
+        <figure class="origin-picture">
+          <img src="kepek/sara-elso-este.webp" width="860" height="645" alt="Az apró Sára egy ember karjában az első este." loading="lazy" decoding="async">
+          <figcaption>Az első este · 2011. október 10.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="timeline-section" aria-labelledby="timeline-title">
+      <div class="timeline-layout wrap">
+        <h2 class="timeline-title" id="timeline-title">Sára <em>lakóhelyei</em></h2>
+        <ol class="timeline">
+          <li>
+            <p class="eyebrow">2011. október – 2013. július</p>
+            <h3>Érd, az első otthon</h3>
+            <p>Itt nőtt fel Sára a négy másik macskánk mellett.</p>
+          </li>
+          <li>
+            <p class="eyebrow">2013. július 2. – 2019. december 23.</p>
+            <h3>Óbuda, a Római-part</h3>
+            <p>A Pók utcai lakótelep egyik 87 négyzetméteres lakásába költöztünk, amit előtte teljesen felújítottunk.</p>
+            <p>Mini 2016. november 2-án, Zsömi 2018. december 18-án halt meg. Nyuszi 2019. február 25-én ment el. Vele Sára különösen jóban volt.</p>
+          </li>
+          <li>
+            <p class="eyebrow">2019. december 23. – 2020. február</p>
+            <h3>Kiköltözés a Római partról</h3>
+            <p>December 23-án hárman költöztünk el a Pók utcai lakótelepről. Sára, Peti és én. Mindig kíváncsi voltam, milyen Budapesten hotelben lakni. Nagyjából ugyanolyan, mint bárhol máshol, bár a Belvárosban tényleg jó lakni.</p>
+          </li>
+          <li>
+            <p class="eyebrow">2020. február 15. </p>
+            <h3>Megint Érd</h3>
+            <p>Peti 2022. március 6-án halt meg. A mai napig hiányzik és a mai napig nem tudom, miben halt meg. Nagyon furcsa volt a halála. 2021 nyarán csatlakozott hozzánk Lorelei. Sárával azóta is olyan se vele, se nélküle a kapcsolatuk. </p>
+            <p>Élünk-éldegélünk.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="character-section" aria-labelledby="character-title">
+      <picture aria-hidden="true"><source media="(max-width: 640px)" srcset="kepek/sara-portre-mobil.webp"><img src="kepek/sara-portre.webp" width="1536" height="2048" alt="" loading="lazy" decoding="async" class="character-photo"></picture>
+      <div class="character wrap">
+        <div class="character-copy">
+          <p class="eyebrow">Milyen Sára?</p>
+          <h2 id="character-title">Egy csupaszív <em>gourmand</em></h2>
+          <p>Sára nem szép cica. Nem is túlzottan okos. Nem kiállítási macska, és végképp nem státuszszimbólum. A bátorság sem az erőssége, habár ha kell, tud harcolni.</p>
+          <p>Nagyon ragaszkodó, csupaszív, és tizenöt évesen is van benne valami kölyökmacskás. Az utóbbi pár évben vettem észre, hogy igazából gourmand a lelkem.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="album" class="album-section wrap" aria-labelledby="album-title">
+      <div class="album-heading">
+        <h2 id="album-title">Sára <em>fotói</em></h2>
+        <p>Válassz egy képet a nagyításhoz.</p>
+      </div>
+      <div class="album-group"><h3>Kölyökkor · 2011</h3><div class="album">
+<a class="tile tile--lead" href="kepek/elso-este.webp"><span class="photo"><img src="kepek/elso-este.webp" width="1100" height="825" alt="Az apró Sára egy ember karjában az első este." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825; object-position: 50% 50%;"></span><span class="tile-caption">Az első este<span class="tile-date">2011. október 10.</span></span></a>
+<a class="tile tile--compact" href="kepek/mancsok.webp"><span class="photo"><img src="kepek/mancsok-kis.webp" width="520" height="390" alt="Sára fehér végű kölyökmancsai egy fafelületen." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">Apró mancsok<span class="tile-date">2011. október 14.</span></span></a>
+<a class="tile tile--feature" href="kepek/forgoszek.webp"><span class="photo"><img src="kepek/forgoszek.webp" width="1100" height="825" alt="A kölyök Sára egy világos forgószéken." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">A forgószékben<span class="tile-date">2011. október 21.</span></span></a>
+<a class="tile tile--compact" href="kepek/pocak.webp"><span class="photo"><img src="kepek/pocak-kis.webp" width="520" height="390" alt="Sára oldalt fekszik, látszik a pöttyös hasa." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">A pöttyös pocak<span class="tile-date">2011. október 21.</span></span></a>
+<a class="tile" href="kepek/iroasztal.webp"><span class="photo"><img src="kepek/iroasztal-kis.webp" width="520" height="390" alt="Kölyök Sára az asztalon, a monitor melletti papírokon." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">Az íróasztalon<span class="tile-date">2011. október 31.</span></span></a>
+<a class="tile" href="kepek/egyutt.webp"><span class="photo"><img src="kepek/egyutt-kis.webp" width="520" height="390" alt="Egy világos cica a monitoron alszik, Sára a mellette lévő asztalon." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">Egy szobában<span class="tile-date">2011. november 15.</span></span></a>
+</div></div>
+<div class="album-group"><h3>A Római-parton · 2014–2019</h3><div class="album album--romai">
+<a class="tile tile--lead" href="kepek/romai-part.webp"><span class="photo"><img src="kepek/romai-part.webp" width="1100" height="825" alt="Napos étkező, a cica az erkélyajtó előtt ül." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">A Római-parton<span class="tile-date">2014. november</span></span></a>
+<a class="tile tile--compact" href="kepek/uvegajto.webp"><span class="photo"><img src="kepek/uvegajto-kis.webp" width="520" height="520" alt="Sára nagyra nyílt szemmel néz ki az üvegajtó egyik kis ablakán." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 1100; object-position: 50% 32%;"></span><span class="tile-caption">Az üvegajtó mögött<span class="tile-date">2015. december 6.</span></span></a>
+<a class="tile tile--feature" href="kepek/pihenes.webp"><span class="photo"><img src="kepek/pihenes.webp" width="1100" height="825" alt="Sára egy takarón pihen, elöl az egyik kinyújtott mancsa látszik." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">Pihenés<span class="tile-date">2017. január 4.</span></span></a>
+<a class="tile tile--compact" href="kepek/konyhapult.webp"><span class="photo"><img src="kepek/konyhapult-kis.webp" width="520" height="693" alt="Két cirmos cica ül a világos konyhapulton." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">A konyhapulton<span class="tile-date">2019. július 11.</span></span></a>
+<a class="tile" href="kepek/erkely.webp"><span class="photo"><img src="kepek/erkely-kis.webp" width="520" height="693" alt="Sára az erkély asztalán ül, mögötte a fák lombja." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Az erkélyen<span class="tile-date">2019. augusztus 27.</span></span></a>
+<a class="tile" href="kepek/szekreny-tetejen.webp"><span class="photo"><img src="kepek/szekreny-tetejen-kis.webp" width="520" height="693" alt="Sára lenyújtja a mancsát a szekrény tetejéről egy felé nyúló kézhez." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 14%;"></span><span class="tile-caption">A szekrény tetején<span class="tile-date">2019. augusztus 31.</span></span></a>
+<a class="tile tile--center" href="kepek/vallon.webp"><span class="photo"><img src="kepek/vallon.webp" width="1099" height="1466" alt="Tükörfotó Sáráról, ahogy egy vállon ül." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 28%;"></span><span class="tile-caption">Vállon ülve<span class="tile-date">2019. szeptember 25.</span></span></a>
+</div></div>
+<div class="album-group"><h3>Későbbi évek · 2023–2025</h3><div class="album">
+<a class="tile tile--lead" href="kepek/cicaorr.webp"><span class="photo"><img src="kepek/cicaorr.webp" width="1099" height="1466" alt="Sára orra és bajusza egészen közelről." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Cicaorr<span class="tile-date">2023. február</span></span></a>
+<a class="tile tile--compact" href="kepek/ablaknal.webp"><span class="photo"><img src="kepek/ablaknal-kis.webp" width="520" height="693" alt="Sára oldalról, az ablak felé nézve." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 37%;"></span><span class="tile-caption">Az ablaknál<span class="tile-date">2023. június</span></span></a>
+<a class="tile" href="kepek/padlon.webp"><span class="photo"><img src="kepek/padlon-kis.webp" width="520" height="693" alt="Sára kinyújtózva fekszik a fapadlón." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Nyújtózás<span class="tile-date">2023. július</span></span></a>
+<a class="tile" href="kepek/napfolt.webp"><span class="photo"><img src="kepek/napfolt-kis.webp" width="520" height="693" alt="Sára egy kerek asztalon ül a napsütésben a könyvespolc előtt." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 62%;"></span><span class="tile-caption">Napfolt<span class="tile-date">2024. október</span></span></a>
+<a class="tile tile--compact" href="kepek/profil.webp"><span class="photo"><img src="kepek/profil-kis.webp" width="520" height="693" alt="Sára profilja egy íróasztal mellett." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Profil<span class="tile-date">2025. március</span></span></a>
+<a class="tile tile--feature" href="kepek/konyvespolc.webp"><span class="photo"><img src="kepek/konyvespolc.webp" width="1099" height="1466" alt="Sára a padlón ül, a napfényes ablak előtt." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 58%;"></span><span class="tile-caption">A könyvespolc mellett<span class="tile-date">2025. július</span></span></a>
+<a class="tile" href="kepek/galler.webp"><span class="photo"><img src="kepek/galler-kis.webp" width="520" height="693" alt="Sára átlátszó védőgallérban fekszik egy rózsaszín takarón." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 42%;"></span><span class="tile-caption">A gallérban<span class="tile-date">2025. július</span></span></a>
+<a class="tile" href="kepek/parna.webp"><span class="photo"><img src="kepek/parna-kis.webp" width="520" height="693" alt="Sára egy virágmintás párnán fekszik és felnéz." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">A virágos párnán<span class="tile-date">2025. október</span></span></a>
+<a class="tile tile--center" href="kepek/ablakfeny.webp"><span class="photo"><img src="kepek/ablakfeny.webp" width="1099" height="1466" alt="Meleg fényű szoba íróasztallal és a széken pihenő cicával." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 56%;"></span><span class="tile-caption">Ablakfény<span class="tile-date">2025. október</span></span></a>
+</div></div>
+<div class="album-group"><h3>Újabb képek · 2026</h3><div class="album album--recent">
+<a class="tile tile--lead" href="kepek/kosar-mellett.webp"><span class="photo"><img src="kepek/kosar-mellett.webp" width="1099" height="1466" alt="Sára ül egy fonott kosár és egy gyertyatartó mellett." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">A kosár mellett<span class="tile-date">2026. november 13.</span></span></a>
+<a class="tile tile--compact" href="kepek/ketten-az-ablaknal.webp"><span class="photo"><img src="kepek/ketten-az-ablaknal-kis.webp" width="520" height="693" alt="Sára és egy fekete cica egymás mellett ül a leeresztett redőny előtt." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Ketten az ablaknál<span class="tile-date">2026. november 16.</span></span></a>
+<a class="tile tile--center" href="kepek/egeszen-kozel.webp"><span class="photo"><img src="kepek/egeszen-kozel.webp" width="1099" height="1466" alt="Közeli kép Sára cirmos fejéről és bajuszáról." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Egészen közel<span class="tile-date">2026. november 20.</span></span></a>
+<a class="tile tile--finale" href="kepek/sara-medital.webp"><span class="photo"><img src="kepek/sara-medital.webp" width="360" height="480" alt="Sára a karosszékben pihen. Felirat a képen: 26-10-26, 7 után Sára meditál." loading="lazy" decoding="async" style="--photo-ratio: 360 / 480;"></span><span class="tile-caption">Sára meditál<span class="tile-date">2026. október 26.</span></span></a>
+</div></div>
+    </section>
+
+    <section id="blog" class="archive-section" aria-labelledby="archive-title">
+      <video id="archive-video" class="archive-media" aria-hidden="true" muted loop playsinline preload="none" poster="kepek/sara-blog-poster.webp" src="kepek/sara-blog-video.mp4"></video>
+      <div class="archive wrap">
+        <h2 id="archive-title">A régi <em>blogból</em></h2>
+        <div class="blog-links">
+          <a href="https://akkreditacio.blogspot.com/2011/10/elso-bator-lepesek-felnottkepzes.html" target="_blank" rel="noopener noreferrer">
+            <time class="eyebrow" datetime="2011-10-13">2011. október 13.</time>
+            <h3>Első, bátor lépések</h3>
+            <p>Így írtam meg pár nappal később, hogyan találtunk Sárára.</p>
+          </a>
+          <a href="https://akkreditacio.blogspot.com/2013/12/kellemes-unnepeket.html" target="_blank" rel="noopener noreferrer">
+            <time class="eyebrow" datetime="2013-12-20">2013. december 20.</time>
+            <h3>Kellemes ünnepeket!</h3>
+            <p>Karácsonyi üdvözlet az előző évi fotóval, amelyen Sára a fán van.</p>
+          </a>
+        </div>
+      </div>
+      <button type="button" class="archive-motion" aria-controls="archive-video" hidden>Videó indítása</button>
+    </section>
+  </main>
+  <footer class="site-foot wrap">
+    <p>Sára és Eszter</p>
+    <div class="footer-links">
+      <a class="contact-link" href="mailto:amladybird@gmail.com">Kapcsolat</a>
+      <a href="#eleje">Vissza az elejére</a>
+    </div>
+  </footer>
+
+  <aside class="cookie-notice" aria-labelledby="cookie-title" hidden>
+    <h2 id="cookie-title">Sütik</h2>
+    <p>Ez a honlap nem állít be analitikai vagy reklámsütiket. A tájékoztató bezárását a böngésződ jegyzi meg.</p>
+    <button type="button">Rendben</button>
+  </aside>
+
+  <dialog id="photobox" aria-labelledby="photobox-title">
+    <div class="lightbox">
+      <div class="lightbox-top">
+        <h2 id="photobox-title">Sára albuma</h2>
+        <form method="dialog"><button type="submit">Bezárás</button></form>
+      </div>
+      <figure>
+        <img id="large-photo" alt="">
+        <figcaption id="photo-caption" aria-live="polite"></figcaption>
+      </figure>
+      <div class="lightbox-controls">
+        <button type="button" id="prev-photo">Előző kép</button>
+        <span id="photo-position"></span>
+        <button type="button" id="next-photo">Következő kép</button>
+      </div>
+    </div>
+  </dialog>
+  <script>
+    const archiveVideo = document.querySelector('#archive-video');
+    const motionButton = document.querySelector('.archive-motion');
+    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let manualPlayback;
+
+    function playArchive() {
+      archiveVideo.muted = true;
+      archiveVideo.play().catch(() => {});
+    }
+
+    archiveVideo.addEventListener('play', () => {
+      motionButton.textContent = 'Videó szüneteltetése';
+    });
+    archiveVideo.addEventListener('pause', () => {
+      motionButton.textContent = 'Videó indítása';
+    });
+    motionButton.hidden = false;
+    motionButton.addEventListener('click', () => {
+      manualPlayback = archiveVideo.paused;
+      if (manualPlayback) playArchive();
+      else archiveVideo.pause();
+    });
+    if ('IntersectionObserver' in window) {
+      const archiveObserver = new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting && (manualPlayback ?? !motionPreference.matches)) playArchive();
+        else archiveVideo.pause();
+      }, {threshold: .15});
+      archiveObserver.observe(document.querySelector('.archive-section'));
+    }
+
+    const cookieNotice = document.querySelector('.cookie-notice');
+    const noticeKey = 'sara-cookie-notice-dismissed';
+    try {
+      cookieNotice.hidden = localStorage.getItem(noticeKey) === 'yes';
+    } catch {
+      cookieNotice.hidden = false;
+    }
+    cookieNotice.querySelector('button').addEventListener('click', () => {
+      cookieNotice.hidden = true;
+      try {
+        localStorage.setItem(noticeKey, 'yes');
+      } catch {
+        // Dismiss the notice for this visit if browser storage is blocked.
+      }
+    });
+
+    const dialog = document.querySelector('#photobox');
+    if (typeof dialog.showModal === 'function') {
+      const photos = [...document.querySelectorAll('.tile')];
+      const largePhoto = document.querySelector('#large-photo');
+      const caption = document.querySelector('#photo-caption');
+      const position = document.querySelector('#photo-position');
+      let index = 0;
+      let opener = null;
+
+      function showPhoto(nextIndex) {
+        index = (nextIndex + photos.length) % photos.length;
+        const tile = photos[index];
+        const thumbnail = tile.querySelector('img');
+        largePhoto.alt = thumbnail.alt;
+        largePhoto.src = tile.getAttribute('href') || thumbnail.src;
+        const tileCaption = tile.querySelector('.tile-caption');
+        caption.textContent = `${tileCaption.querySelector('.tile-date').textContent} · ${tileCaption.firstChild.textContent}`;
+        position.textContent = `${index + 1} / ${photos.length}`;
+      }
+
+      photos.forEach((tile, tileIndex) => {
+        if (tile.tagName === 'BUTTON') tile.disabled = false;
+        tile.addEventListener('click', event => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          opener = tile;
+          showPhoto(tileIndex);
+          dialog.showModal();
+        });
+      });
+      document.querySelector('#prev-photo').onclick = () => showPhoto(index - 1);
+      document.querySelector('#next-photo').onclick = () => showPhoto(index + 1);
+      dialog.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft') showPhoto(index - 1);
+        if (event.key === 'ArrowRight') showPhoto(index + 1);
+      });
+      dialog.addEventListener('click', event => {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.addEventListener('close', () => {
+        largePhoto.removeAttribute('src');
+        opener?.focus({preventScroll: true});
+      });
+    }
+  </script>
+</body>
+</html>

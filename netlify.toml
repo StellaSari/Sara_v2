@@ -1,0 +1,3 @@
+[build]
+  command = "unzip -o sara-netlify-facebook.zip -x index.html netlify.toml && node netlify-build.mjs"
+  publish = "dist"
