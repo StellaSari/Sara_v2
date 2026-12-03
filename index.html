@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Sára, a 15 éves cica története és családi fotóalbuma. Az óbudai útszéltől az érdi hétköznapokig.">
+  <meta name="description" content="Sára, a cirmos életének naplója, fotókkal és történetekkel az érdi hétköznapokból.">
   <meta name="robots" content="noindex, nofollow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="hu_HU">
   <meta property="og:title" content="Sára · Élünk-éldegélünk">
-  <meta property="og:description" content="Egy cirmos története 26 fotóban, az első estétől az érdi hétköznapokig.">
+  <meta property="og:description" content="Sára, a cirmos életének naplója. Régi és új fotók, történetek, hétköznapok.">
   <meta property="og:url" content="/">
   <meta property="og:image" content="/kepek/sara-facebook-preview.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -61,8 +61,8 @@
     .hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: calc(clamp(34rem, 45vw, 50rem) + 76px); padding-top: var(--masthead-height); overflow: hidden; color: #fff; background: #2a2025; }
     .hero-picture, .hero-picture img, .hero::before { position: absolute; inset: 0; width: 100%; height: 100%; }
     .hero-picture { z-index: -2; }
-    .hero-picture img { object-fit: cover; object-position: 50% 32%; }
-    .hero::before { content: ""; z-index: -1; background: linear-gradient(180deg, rgb(18 13 17 / .81), rgb(18 13 17 / .62) 4.75rem, transparent 10.5rem), linear-gradient(90deg, rgb(24 15 21 / .91), rgb(24 15 21 / .77) 27%, rgb(24 15 21 / .26) 58%, transparent 86%); }
+    .hero-picture img { object-fit: cover; object-position: 50% 41%; }
+    .hero::before { content: ""; z-index: -1; background: linear-gradient(180deg, rgb(18 13 17 / .81), rgb(18 13 17 / .62) 4.75rem, transparent 10.5rem), linear-gradient(90deg, rgb(24 15 21 / .78), rgb(24 15 21 / .64) 25%, rgb(24 15 21 / .16) 52%, transparent 72%); }
     .hero-copy { padding-block: clamp(3rem, 6vw, 6rem); }
     .hero h1 { font-size: clamp(7rem, 14vw, 13rem); line-height: .9; letter-spacing: -.055em; margin: .13em 0 .16em -.045em; }
     .hero-link { display: inline-flex; align-items: center; justify-content: center; min-height: 3.75rem; margin-top: 2rem; padding: .9rem 2.25rem; border: 1px solid currentColor; font-size: .875rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; transition: background-color .22s ease, color .22s ease; }
@@ -75,11 +75,11 @@
     .origin-picture { color: var(--muted); }
     .origin-picture img { width: 100%; height: auto; }
     .origin-picture figcaption { margin-top: .85rem; font-size: .875rem; }
-    .timeline-section { padding-block: calc(.75 * var(--section-space)); color: #fff; background: var(--graphite); }
+    .timeline-section { padding-block: calc(.75 * var(--section-space)); color: var(--ink); background: #E0E1E0; }
     .timeline-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: clamp(2.5rem, 8.5vw, 8rem); }
     .timeline-title em { display: block; }
     .timeline { display: grid; gap: clamp(2.6rem, 5vw, 4.8rem); list-style: none; padding: 0; margin: 0; }
-    .timeline .eyebrow { margin-bottom: .75rem; color: #efbac8; }
+    .timeline .eyebrow { margin-bottom: .75rem; color: var(--berry); }
     .timeline h3 { margin-bottom: 1.15rem; }
     .timeline p + p { margin-top: .95rem; }
     .character-section, .archive-section { position: relative; isolation: isolate; display: grid; align-items: center; overflow: hidden; color: #fff; background: var(--graphite); }
@@ -158,7 +158,7 @@
       .hero::before { background: linear-gradient(180deg, rgb(18 13 17 / .82), rgb(18 13 17 / .67) 3.75rem, transparent 8rem), linear-gradient(0deg, rgb(24 15 21 / .96), rgb(24 15 21 / .81) 31%, rgb(24 15 21 / .3) 61%, transparent 83%); }
       .hero-copy { padding-block: 3rem 2.5rem; }
       .hero h1 { font-size: clamp(7rem, 25vw, 9rem); }
-      .hero-picture img { object-position: 68% 24%; }
+      .hero-picture img { object-position: 53% 37%; }
       .hero-link { min-height: 3.5rem; margin-top: 1.25rem; padding-inline: 1.65rem; }
       .character-section { min-height: 41rem; align-items: end; padding-block: 12rem 3.5rem; }
       .character-photo { object-position: 54% 43%; }
@@ -191,7 +191,7 @@
   </header>
   <main id="tartalom">
     <div class="hero">
-      <picture class="hero-picture"><source media="(max-width: 640px)" srcset="kepek/sara-hero-mobil.webp"><img src="kepek/sara-hero-szeles.webp" width="1536" height="1320" alt="Sára, a cirmos macska az ablak felé néz." loading="eager" decoding="async" fetchpriority="high"></picture>
+      <picture class="hero-picture"><source media="(max-width: 640px)" srcset="kepek/sara-naplo-hero-mobil.webp"><img src="kepek/sara-naplo-hero.webp" width="1688" height="2250" alt="Sára a varrógépasztalon ül a könyvespolc mellett." loading="eager" decoding="async" fetchpriority="high"></picture>
       <div class="hero-copy wrap">
         <h1>Sára</h1>
         <a class="hero-link" href="#tortenet">Sára története</a>
@@ -259,40 +259,40 @@
     <section id="album" class="album-section wrap" aria-labelledby="album-title">
       <div class="album-heading">
         <h2 id="album-title">Sára <em>fotói</em></h2>
-        <p>Válassz egy képet a nagyításhoz.</p>
+        <p>Pillanatok Sára naplójából. A képekre kattintva nagyíthatsz.</p>
       </div>
       <div class="album-group"><h3>Kölyökkor · 2011</h3><div class="album">
 <a class="tile tile--lead" href="kepek/elso-este.webp"><span class="photo"><img src="kepek/elso-este.webp" width="1100" height="825" alt="Az apró Sára egy ember karjában az első este." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825; object-position: 50% 50%;"></span><span class="tile-caption">Az első este<span class="tile-date">2011. október 10.</span></span></a>
 <a class="tile tile--compact" href="kepek/mancsok.webp"><span class="photo"><img src="kepek/mancsok-kis.webp" width="520" height="390" alt="Sára fehér végű kölyökmancsai egy fafelületen." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">Apró mancsok<span class="tile-date">2011. október 14.</span></span></a>
-<a class="tile tile--feature" href="kepek/forgoszek.webp"><span class="photo"><img src="kepek/forgoszek.webp" width="1100" height="825" alt="A kölyök Sára egy világos forgószéken." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">A forgószékben<span class="tile-date">2011. október 21.</span></span></a>
-<a class="tile tile--compact" href="kepek/pocak.webp"><span class="photo"><img src="kepek/pocak-kis.webp" width="520" height="390" alt="Sára oldalt fekszik, látszik a pöttyös hasa." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">A pöttyös pocak<span class="tile-date">2011. október 21.</span></span></a>
+<a class="tile" href="kepek/forgoszek.webp"><span class="photo"><img src="kepek/forgoszek.webp" width="1100" height="825" alt="A kölyök Sára egy világos forgószéken." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">A forgószékben<span class="tile-date">2011. október 21.</span></span></a>
 <a class="tile" href="kepek/iroasztal.webp"><span class="photo"><img src="kepek/iroasztal-kis.webp" width="520" height="390" alt="Kölyök Sára az asztalon, a monitor melletti papírokon." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">Az íróasztalon<span class="tile-date">2011. október 31.</span></span></a>
-<a class="tile" href="kepek/egyutt.webp"><span class="photo"><img src="kepek/egyutt-kis.webp" width="520" height="390" alt="Egy világos cica a monitoron alszik, Sára a mellette lévő asztalon." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">Egy szobában<span class="tile-date">2011. november 15.</span></span></a>
+<a class="tile tile--center" href="kepek/egyutt.webp"><span class="photo"><img src="kepek/egyutt-kis.webp" width="520" height="390" alt="Egy világos cica a monitoron alszik, Sára a mellette lévő asztalon." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">Egy szobában<span class="tile-date">2011. november 15.</span></span></a>
 </div></div>
 <div class="album-group"><h3>A Római-parton · 2014–2019</h3><div class="album album--romai">
 <a class="tile tile--lead" href="kepek/romai-part.webp"><span class="photo"><img src="kepek/romai-part.webp" width="1100" height="825" alt="Napos étkező, a cica az erkélyajtó előtt ül." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">A Római-parton<span class="tile-date">2014. november</span></span></a>
-<a class="tile tile--compact" href="kepek/uvegajto.webp"><span class="photo"><img src="kepek/uvegajto-kis.webp" width="520" height="520" alt="Sára nagyra nyílt szemmel néz ki az üvegajtó egyik kis ablakán." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 1100; object-position: 50% 32%;"></span><span class="tile-caption">Az üvegajtó mögött<span class="tile-date">2015. december 6.</span></span></a>
-<a class="tile tile--feature" href="kepek/pihenes.webp"><span class="photo"><img src="kepek/pihenes.webp" width="1100" height="825" alt="Sára egy takarón pihen, elöl az egyik kinyújtott mancsa látszik." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">Pihenés<span class="tile-date">2017. január 4.</span></span></a>
+<a class="tile tile--compact" href="kepek/pihenes.webp"><span class="photo"><img src="kepek/pihenes.webp" width="1100" height="825" alt="Sára egy takarón pihen, elöl az egyik kinyújtott mancsa látszik." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 825;"></span><span class="tile-caption">Pihenés<span class="tile-date">2017. január 4.</span></span></a>
+<a class="tile tile--feature" href="kepek/sara-naplo-kandallo.webp"><span class="photo"><img src="kepek/sara-naplo-kandallo.webp" width="1100" height="1466" alt="Sára a fekete széken ül a kandalló előtt." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 1466;"></span><span class="tile-caption">A kandalló előtt<span class="tile-date">2019. május 7.</span></span></a>
 <a class="tile tile--compact" href="kepek/konyhapult.webp"><span class="photo"><img src="kepek/konyhapult-kis.webp" width="520" height="693" alt="Két cirmos cica ül a világos konyhapulton." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">A konyhapulton<span class="tile-date">2019. július 11.</span></span></a>
 <a class="tile" href="kepek/erkely.webp"><span class="photo"><img src="kepek/erkely-kis.webp" width="520" height="693" alt="Sára az erkély asztalán ül, mögötte a fák lombja." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Az erkélyen<span class="tile-date">2019. augusztus 27.</span></span></a>
-<a class="tile" href="kepek/szekreny-tetejen.webp"><span class="photo"><img src="kepek/szekreny-tetejen-kis.webp" width="520" height="693" alt="Sára lenyújtja a mancsát a szekrény tetejéről egy felé nyúló kézhez." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 14%;"></span><span class="tile-caption">A szekrény tetején<span class="tile-date">2019. augusztus 31.</span></span></a>
-<a class="tile tile--center" href="kepek/vallon.webp"><span class="photo"><img src="kepek/vallon.webp" width="1099" height="1466" alt="Tükörfotó Sáráról, ahogy egy vállon ül." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 28%;"></span><span class="tile-caption">Vállon ülve<span class="tile-date">2019. szeptember 25.</span></span></a>
+<a class="tile" href="kepek/vallon.webp"><span class="photo"><img src="kepek/vallon.webp" width="1099" height="1466" alt="Tükörfotó Sáráról, ahogy egy vállon ül." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 28%;"></span><span class="tile-caption">Vállon ülve<span class="tile-date">2019. szeptember 25.</span></span></a>
 </div></div>
 <div class="album-group"><h3>Későbbi évek · 2023–2025</h3><div class="album">
-<a class="tile tile--lead" href="kepek/cicaorr.webp"><span class="photo"><img src="kepek/cicaorr.webp" width="1099" height="1466" alt="Sára orra és bajusza egészen közelről." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Cicaorr<span class="tile-date">2023. február</span></span></a>
-<a class="tile tile--compact" href="kepek/ablaknal.webp"><span class="photo"><img src="kepek/ablaknal-kis.webp" width="520" height="693" alt="Sára oldalról, az ablak felé nézve." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 37%;"></span><span class="tile-caption">Az ablaknál<span class="tile-date">2023. június</span></span></a>
-<a class="tile" href="kepek/padlon.webp"><span class="photo"><img src="kepek/padlon-kis.webp" width="520" height="693" alt="Sára kinyújtózva fekszik a fapadlón." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Nyújtózás<span class="tile-date">2023. július</span></span></a>
+<a class="tile tile--lead" href="kepek/ablaknal.webp"><span class="photo"><img src="kepek/ablaknal-kis.webp" width="520" height="693" alt="Sára oldalról, az ablak felé nézve." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 37%;"></span><span class="tile-caption">Az ablaknál<span class="tile-date">2023. június</span></span></a>
+<a class="tile tile--compact" href="kepek/padlon.webp"><span class="photo"><img src="kepek/padlon-kis.webp" width="520" height="693" alt="Sára kinyújtózva fekszik a fapadlón." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Nyújtózás<span class="tile-date">2023. július</span></span></a>
 <a class="tile" href="kepek/napfolt.webp"><span class="photo"><img src="kepek/napfolt-kis.webp" width="520" height="693" alt="Sára egy kerek asztalon ül a napsütésben a könyvespolc előtt." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 62%;"></span><span class="tile-caption">Napfolt<span class="tile-date">2024. október</span></span></a>
+<a class="tile" href="kepek/sara-naplo-delutani-szieszta.webp"><span class="photo"><img src="kepek/sara-naplo-delutani-szieszta.webp" width="1100" height="1466" alt="Sára összegömbölyödve alszik egy napfényes karosszékben." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 1466;"></span><span class="tile-caption">Szieszta a karosszékben<span class="tile-date">2024. november 6.</span></span></a>
 <a class="tile tile--compact" href="kepek/profil.webp"><span class="photo"><img src="kepek/profil-kis.webp" width="520" height="693" alt="Sára profilja egy íróasztal mellett." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Profil<span class="tile-date">2025. március</span></span></a>
 <a class="tile tile--feature" href="kepek/konyvespolc.webp"><span class="photo"><img src="kepek/konyvespolc.webp" width="1099" height="1466" alt="Sára a padlón ül, a napfényes ablak előtt." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 58%;"></span><span class="tile-caption">A könyvespolc mellett<span class="tile-date">2025. július</span></span></a>
 <a class="tile" href="kepek/galler.webp"><span class="photo"><img src="kepek/galler-kis.webp" width="520" height="693" alt="Sára átlátszó védőgallérban fekszik egy rózsaszín takarón." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 42%;"></span><span class="tile-caption">A gallérban<span class="tile-date">2025. július</span></span></a>
-<a class="tile" href="kepek/parna.webp"><span class="photo"><img src="kepek/parna-kis.webp" width="520" height="693" alt="Sára egy virágmintás párnán fekszik és felnéz." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">A virágos párnán<span class="tile-date">2025. október</span></span></a>
-<a class="tile tile--center" href="kepek/ablakfeny.webp"><span class="photo"><img src="kepek/ablakfeny.webp" width="1099" height="1466" alt="Meleg fényű szoba íróasztallal és a széken pihenő cicával." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 56%;"></span><span class="tile-caption">Ablakfény<span class="tile-date">2025. október</span></span></a>
+<a class="tile" href="kepek/parna.webp"><span class="photo"><img src="kepek/parna-kis.webp" width="520" height="693" alt="Sára egy virágmintás párnán fekszik és felnéz." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">A chinoiserie párnánál, a szétkarmolt széken :-)<span class="tile-date">2025. október</span></span></a>
+<a class="tile" href="kepek/ablakfeny.webp"><span class="photo"><img src="kepek/ablakfeny.webp" width="1099" height="1466" alt="Meleg fényű szoba íróasztallal és a széken pihenő cicával." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466; object-position: 50% 56%;"></span><span class="tile-caption">Ablakfény<span class="tile-date">2025. október</span></span></a>
+<a class="tile" href="kepek/sara-naplo-varrogep.webp"><span class="photo"><img src="kepek/sara-naplo-varrogep.webp" width="1100" height="1466" alt="Sára a Singer varrógépasztalra tett párnán alszik." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 1466;"></span><span class="tile-caption">A varrógépasztalon<span class="tile-date">2025. november 12.</span></span></a>
 </div></div>
 <div class="album-group"><h3>Újabb képek · 2026</h3><div class="album album--recent">
-<a class="tile tile--lead" href="kepek/kosar-mellett.webp"><span class="photo"><img src="kepek/kosar-mellett.webp" width="1099" height="1466" alt="Sára ül egy fonott kosár és egy gyertyatartó mellett." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">A kosár mellett<span class="tile-date">2026. november 13.</span></span></a>
-<a class="tile tile--compact" href="kepek/ketten-az-ablaknal.webp"><span class="photo"><img src="kepek/ketten-az-ablaknal-kis.webp" width="520" height="693" alt="Sára és egy fekete cica egymás mellett ül a leeresztett redőny előtt." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Ketten az ablaknál<span class="tile-date">2026. november 16.</span></span></a>
-<a class="tile tile--center" href="kepek/egeszen-kozel.webp"><span class="photo"><img src="kepek/egeszen-kozel.webp" width="1099" height="1466" alt="Közeli kép Sára cirmos fejéről és bajuszáról." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Egészen közel<span class="tile-date">2026. november 20.</span></span></a>
+<a class="tile tile--lead" href="kepek/sara-naplo-dorombol.webp"><span class="photo"><img src="kepek/sara-naplo-dorombol.webp" width="1120" height="840" alt="Színes, dátumozott naplókép a doromboló Sáráról." loading="lazy" decoding="async" style="--photo-ratio: 1120 / 840;"></span><span class="tile-caption">Sára dorombol<span class="tile-date">2026. október 17.</span></span></a>
+<a class="tile tile--compact" href="kepek/sara-naplo-sargafal.webp"><span class="photo"><img src="kepek/sara-naplo-sargafal.webp" width="1100" height="1466" alt="Sára egy asztalon ül, és felnéz a sárga fal mellett." loading="lazy" decoding="async" style="--photo-ratio: 1100 / 1466;"></span><span class="tile-caption">A sárga falnál<span class="tile-date">2026. november 3.</span></span></a>
+<a class="tile" href="kepek/kosar-mellett.webp"><span class="photo"><img src="kepek/kosar-mellett.webp" width="1099" height="1466" alt="Sára ül egy fonott kosár és egy gyertyatartó mellett." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">A kosár mellett<span class="tile-date">2026. november 13.</span></span></a>
+<a class="tile" href="kepek/ketten-az-ablaknal.webp"><span class="photo"><img src="kepek/ketten-az-ablaknal-kis.webp" width="520" height="693" alt="Sára és egy fekete cica egymás mellett ül a leeresztett redőny előtt." loading="lazy" decoding="async" style="--photo-ratio: 1099 / 1466;"></span><span class="tile-caption">Ketten az ablaknál<span class="tile-date">2026. november 16.</span></span></a>
 <a class="tile tile--finale" href="kepek/sara-medital.webp"><span class="photo"><img src="kepek/sara-medital.webp" width="360" height="480" alt="Sára a karosszékben pihen. Felirat a képen: 26-10-26, 7 után Sára meditál." loading="lazy" decoding="async" style="--photo-ratio: 360 / 480;"></span><span class="tile-caption">Sára meditál<span class="tile-date">2026. október 26.</span></span></a>
 </div></div>
     </section>
